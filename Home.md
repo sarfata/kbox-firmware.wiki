@@ -1,5 +1,3 @@
-# KBox Wiki
-
 ## Getting started with KBox
 
 (Coming soon!)
