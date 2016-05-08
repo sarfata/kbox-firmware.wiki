@@ -1,6 +1,6 @@
-# Developer Setup
-
 Thanks to [PlatformIO](http://platformio.org/) it is very easy to develop for KBox on Windows, Linux, Mac OS.
+
+# Installation
 
 ## Installing PlatformIO
 
@@ -38,6 +38,8 @@ If you do not already have a favorite IDE, you can use [Atom](https://atom.io). 
  - Type "platformio" in the search box and install `platformio-ide`
  - Restart Atom after the installation and open the project
  - Watch the "Getting started with Atom" video on the [Atom documentation](https://atom.io/docs) page
+
+# Usage
 
 ## Building KBox firmware
 
