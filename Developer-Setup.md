@@ -73,7 +73,10 @@ To upload the WiFi firmware:
 
     $ platformio run -e esp -t upload
 
-> Note: There is a known bug which prevents this from working at the moment. See [issue #2](/sarfata/kbox-firmware/issues/2) for a work-around until we fix this.
+> *Note:* There is a [known bug](/sarfata/kbox-firmware/issues/2) which prevents this from working at the moment. Until we fix this bug, you can use [esptool.py](https://github.com/themadinventor/esptool) to flash the firmware:
+>
+>     $ esptool.py --port /dev/ttyACM0 write_flash 0x0 .pioens/esp/firmware.bin
+
 
 ## Using Atom to build and flash
 
@@ -205,4 +208,3 @@ To load a firmware with GDB, simply use the `load` command:
     Start address 0x0, load size 78852
     Transfer rate: 14 KB/sec, 9856 bytes/write.
     (gdb)
-
