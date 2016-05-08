@@ -71,7 +71,9 @@ To upload the WiFi firmware:
 
     $ platformio run -e esp -t upload
 
-### Building and flashing with Atom
+> Note: There is a known bug which prevents this from working at the moment. See [issue #2](/sarfata/kbox-firmware/issues/2) for a work-around until we fix this.
+
+## Using Atom to build and flash
 
 If you are using Atom, you can choose which program you want to work on (the main firmware `host`, the wifi firmware `esp` or the special firmware to upload the wifi firmware `program-esp`) via the selector at the bottom of the screen:
 
