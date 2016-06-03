@@ -11,6 +11,20 @@ The general steps are the same for all platforms:
         $ python --version
         Python 2.7.11
 
+   To install python on Windows, [download an installer here](https://www.python.org/downloads/windows/).
+
+ - Make sure you have the python package manager `pip`
+
+   - On Windows, it will be automatically installed with python.
+
+   - On Mac OS:
+
+            $ sudo easy_install pip
+
+   - On Linux:
+
+            $ sudo apt-get install python-pip
+
  - Update the python package manager `pip`
 
         $ pip install -U pip
@@ -30,6 +44,10 @@ The general steps are the same for all platforms:
 
 ## Installing Atom
 
+> **This step is optional.**
+>
+> Even if you are having trouble with Atom, you will still be able to compile and upload the firmware. You will just need a different text editor. 
+
 If you do not already have a favorite IDE, you can use [Atom](https://atom.io). It's a free and very capable solution!
 
  - Get Atom for your platform from https://atom.io/.
@@ -43,7 +61,7 @@ If you do not already have a favorite IDE, you can use [Atom](https://atom.io). 
 
 ## Building KBox firmware
 
-To build KBox firmware, run:
+To build KBox firmware, make sure you are in the `kbox-firmware` directory and run:
 
     $ platformio run -e host
 
