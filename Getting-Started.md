@@ -76,6 +76,10 @@ KBox has two NMEA inputs. By default, they are both configured at 38400 and all 
 
 The first one should be connected to an AIS receiver or to a GPS. For example, the [[Standard Horizon GX2200|http://www.amazon.com/Standard-Horizon-GX2200B-Matrix-Black/dp/B00IASRVWY]] is a VHF radio with GPS and AIS receivers included.
 
+> **About NMEA0183 wiring
+>
+> If you do not understand why the inputs have a `-` and `+` but the output have a `GND`, `-` and `+` I strongly recommend reading [[Actisense NMEA0183 "bible"|http://www.actisense.com/products/nmea-0183/nbf-3/downloads-nbf-3.html?download=271:nbf-3-nmea-0183-information-sheet]]. It's succinct, clear and exhaustive!
+
 ## NMEA0183 Outputs
 
 By default, they are not used but feel free to connect any equipment, we will see how to configure the outputs later.
