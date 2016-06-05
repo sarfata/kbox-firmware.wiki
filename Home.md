@@ -1,6 +1,6 @@
 ## Getting started with KBox
 
-(Coming soon!)
+Just got your KBox? Check out our [[Getting Started|getting-started]] guide to walk you through the basics of KBox.
 
 ## Get started writing code for KBox
 
