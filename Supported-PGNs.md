@@ -25,7 +25,7 @@ And here is a list of other PGNs and our plans for them.
 | 129539 | GNSS DOP | 🚫 | |
 | 129540 | GNSS Satellites in view | 🚫 |
 | 127258 | Magnetic variation | 🚫 | We should support receiving and sending this (need to figure out a source for this) |
-| 127250 | Vessel heading (magnetic) | 👍 | We should support sending this from the IMU. |
-| 127251 | Rate of turn | 👍  | We should support sending this from the IMU. |
-| 127257 | Attitude (Pitch & Roll) | 🚫 | We should support sending this from the IMU. |
+| 127250 | Vessel heading (magnetic) | 👍 | We should support sending this from the IMU. Cf [#6](https://github.com/sarfata/kbox-firmware/issues/6) |
+| 127251 | Rate of turn | 👍  | We should support sending this from the IMU. Cf [#6](https://github.com/sarfata/kbox-firmware/issues/6) |
+| 127257 | Attitude (Pitch & Roll) | 🚫 | We should support sending this from the IMU. Cf [#6](https://github.com/sarfata/kbox-firmware/issues/6) |
 
