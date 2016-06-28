@@ -2,7 +2,7 @@ KBox relies on the [NMEA2000 library](https://github.com/ttlappalainen/NMEA2000/
 
 Regardless of whether they are supported by the library, all PGNs are converted into NMEA0183 `$PCDIN` sentences and forwarded via WiFi. iNavX and other apps will decode some of them.
 
-# PGNs processed by KBox
+## PGNs processed by KBox
 
 Here is the list of PGNs that are currently sent or received by KBox.
 
@@ -12,7 +12,7 @@ Here is the list of PGNs that are currently sent or received by KBox.
 | 127508 | Battery voltage and current | KBox sends 4 battery voltages: Supply voltage, and Bat1, Bat2, Bat3. No current information is sent at the moment. | Works with iNavX. Does not work with Raymarine i70. Will require some further investigation. |
 
 
-# Future plans
+## Future plans
 
 And here is a list of other PGNs and our plans for them.
 
@@ -25,6 +25,7 @@ And here is a list of other PGNs and our plans for them.
 | 129539 | GNSS DOP | 🚫 | |
 | 129540 | GNSS Satellites in view | 🚫 |
 | 127258 | Magnetic variation | 🚫 | We should support receiving and sending this (need to figure out a source for this) |
+| 127250 | Vessel heading (magnetic) | 👍 | We should support sending this from the IMU. |
 | 127251 | Rate of turn | 👍  | We should support sending this from the IMU. |
 | 127257 | Attitude (Pitch & Roll) | 🚫 | We should support sending this from the IMU. |
 
