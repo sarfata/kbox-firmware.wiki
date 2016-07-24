@@ -79,22 +79,18 @@ To build the WiFi firmware, run:
 
     $ platformio run -e esp
 
-To flash the WiFi firmware, you must first flash a special program in the main micro-controller. That program will allow you to upload the WiFi firmware.
-
-To build and upload the special firmware:
-
-    $ platformio run -e program-esp -t upload
-
-> When you upload the special firmware upload image, the led on the top right corner will be green to show that the board is ready to receive the WiFi firmware. The "running light" led on the bottom left corner will blink when data is sent or received.
-
 To upload the WiFi firmware:
 
     $ platformio run -e esp -t upload
 
-> *Note:* There is a [known bug](/sarfata/kbox-firmware/issues/2) which prevents this from working at the moment. Until we fix this bug, you can use [esptool.py](https://github.com/themadinventor/esptool) to flash the firmware:
+> Uploading a WiFi firmware relies on the host firmware detecting that you are trying to program the WiFi module. This is accomplished by [detecting when the serial port is set to 230400 bauds](/sarfata/kbox-firmware/blob/master/src/host/main.cpp#L128). This has been tested on Linux/Windows/macOS (see [#5](/sarfata/kbox-firmware/pull/5)).
 >
->     $ esptool.py --port /dev/ttyACM0 write_flash 0x0 .pioens/esp/firmware.bin
-
+> If it does not work, you can still upload the programmer only onto the host and try flashing again:
+>
+>        $ platformio run -e program-esp -t upload
+>        $ platformio run -e esp -t upload
+> 
+> Debug output will be available on the NMEA2 output of KBox at 920800/8/N/1. You will need a serial adapter to receive it.
 
 ## Using Atom to build and flash
 
@@ -106,3 +102,7 @@ Just follow the instructions above, and select a similar command. For example, t
 
 ![PlatformIO selecting Upload for environment host](http://i.imgur.com/V6hr4FX.png)
 
+You can also open a Terminal window in Atom and type the command manually:
+
+    platformio run -e host -t upload
+    platformio run -e esp -t upload
