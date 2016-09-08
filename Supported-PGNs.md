@@ -8,7 +8,7 @@ Here is the list of PGNs that are currently sent or received by KBox.
 
 | PGN | Description | Support in KBox | Tested with |
 | --- | ---         |  ---             | --- |
-| 130311 | Temperature / Humidity / Pressure | KBox sends the barometric pressure and also includes a "outside temperature" which is actually the temperature of the barometer chip, and a fake humidity of 42%. (this is mostly for testing). | Barometric pressure, temperature and humidity all ok on Raymarine i70 display. The display does not support "inside temperature" which would be better for KBox. Also tested on iNavX. |
+| 130311 | Temperature / Humidity / Pressure | KBox sends the barometric pressure and also includes a "outside temperature" which is actually the temperature of the barometer chip, and a fake humidity of 42%. (this is mostly for testing). | Barometric pressure, temperature and humidity all ok on Raymarine i70 display. The display does not support "inside temperature" (or "inside humidity") which would be better for KBox. Also tested AOK on iNavX. |
 | 127508 | Battery voltage and current | KBox sends 4 battery voltages: Supply voltage, and Bat1, Bat2, Bat3. No current information is sent at the moment. | Works with iNavX. Does not work with Raymarine i70. Will require some further investigation. |
 
 
