@@ -40,7 +40,7 @@ The general steps are the same for all platforms:
  - Make sure PlatformIO is working
 
         $ platformio --version
-        PlatformIO, version 2.9.1
+        PlatformIO, version 3.1.0
 
 ## Installing Atom
 
