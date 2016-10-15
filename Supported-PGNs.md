@@ -8,8 +8,10 @@ Here is the list of PGNs that are currently sent or received by KBox.
 
 | PGN | Description | Support in KBox | Tested with |
 | --- | ---         |  ---             | --- |
-| 130311 | Temperature / Humidity / Pressure | KBox sends the barometric pressure and also includes a "outside temperature" which is actually the temperature of the barometer chip, and a fake humidity of 42%. (this is mostly for testing). | Barometric pressure, temperature and humidity all ok on Raymarine i70 display. The display does not support "inside temperature" (or "inside humidity") which would be better for KBox. Also tested AOK on iNavX. |
-| 127508 | Battery voltage and current | KBox sends 4 battery voltages: Supply voltage, and Bat1, Bat2, Bat3. No current information is sent at the moment. | Works with iNavX. Does not work with Raymarine i70. Will require some further investigation. |
+| 130311 | Temperature / Humidity / Pressure | KBox sends the barometric pressure and also includes a "outside temperature" which is actually the temperature of the barometer chip, and a fake humidity of 42%. (this is mostly for testing). | :white_check_mark: canboat analyzer<br/>:white_check_mark: Raymarine i70: Barometric pressure, temperature and humidity all ok. The display does not support "inside temperature" (or "inside humidity") which would be better for KBox.<br/>:white_check_mark: iNavX. |
+| 127508 | Battery voltage and current | KBox sends 4 battery voltages: Supply voltage, and Bat1, Bat2, Bat3. No current information is sent at the moment. | :white_check_mark:Canboat analyzer<br/>:white_check_mark:iNavX.<br/> :no_entry_sign:Does not work with Raymarine i70. Will require some further investigation. |
+| 127257 | Attitude | KBox sends the current pitch and roll of the boat. Yaw is also sent but is always 0. | :white_check_mark:Canboat analyzer<br/>:white_check_mark:Raymarine i70 only shows roll as "tilt". |
+| 127250 | Vessel Heading | KBox sends current magnetic heading measured by internal compass. | :white_check_mark: Canboat analyzer<br/>:white_check_mark:Raymarine i70 displays it - but incorrectly reports it as a true heading. |
 
 
 ## Future plans
@@ -25,7 +27,6 @@ And here is a list of other PGNs and our plans for them.
 | 129539 | GNSS DOP | 🚫 | |
 | 129540 | GNSS Satellites in view | 🚫 |
 | 127258 | Magnetic variation | 🚫 | We should support receiving and sending this (need to figure out a source for this) |
-| 127250 | Vessel heading (magnetic) | 👍 | We should support sending this from the IMU. Cf [#6](https://github.com/sarfata/kbox-firmware/issues/6) |
-| 127251 | Rate of turn | 👍  | We should support sending this from the IMU. Cf [#6](https://github.com/sarfata/kbox-firmware/issues/6) |
-| 127257 | Attitude (Pitch & Roll) | 🚫 | We should support sending this from the IMU. Cf [#6](https://github.com/sarfata/kbox-firmware/issues/6) |
+| 127251 | Rate of turn | 👍  | We should support sending this from the IMU. Cf [#6](https://github.com/sarfata/kbox-firmware/issues/22) |
+
 
