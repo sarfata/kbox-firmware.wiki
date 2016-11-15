@@ -26,7 +26,7 @@ Notice that there is an LED next to the USB connector. At this point, the LED sh
 
 Take your favorite mobile device and search for a network called "KBox" and connect to it.
 
-Now using iNavX or another navigation app, connect to `192.168.4.1` on port `4242` via TCP. You will start receiving data from KBox.
+Now using iNavX or another navigation app, connect to `192.168.4.1` on port `10110` via TCP. You will start receiving data from KBox.
 
 ![iNavX Configuration for KBox](https://s3.amazonaws.com/kbox-docs/kbox-inavx-connection.png)
 
