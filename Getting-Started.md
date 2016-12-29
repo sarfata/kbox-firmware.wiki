@@ -118,9 +118,9 @@ To reconfigure KBox you need to be able to recompile the source. Take a look at 
 
 ## How to change the WiFi network name and add a password?
 
-Edit [[`src/esp/main.cpp`|https://github.com/sarfata/kbox-firmware/blob/master/src/esp/main.cpp#L47]] and replace:
+Edit [[src/esp/main.cpp|https://github.com/sarfata/kbox-firmware/blob/master/src/esp/main.cpp#L47]] and replace:
 
-     WiFi.softAP("KBox");
+    WiFi.softAP("KBox");
 
 by:
 
@@ -129,10 +129,16 @@ by:
 
 ## How to connect to an existing WiFi network?
 
-Edit [[`src/esp/main.cpp`|https://github.com/sarfata/kbox-firmware/blob/master/src/esp/main.cpp#L47]] and replace:
+Edit [[src/esp/main.cpp|https://github.com/sarfata/kbox-firmware/blob/master/src/esp/main.cpp#L47]] and replace:
 
-     // Connect to an existing network
-     WiFi.begin("Comanche", "SuperSecretPassword");
+    WiFi.mode(WIFI_AP);
+    WiFi.softAP("KBox");
+
+by:
+
+    // Connect to an existing network
+    WiFi.mode(WIFI_STA);
+    WiFi.begin("Comanche", "SuperSecretPassword");
 
 ## How to change the NMEA0183 speed?
 
