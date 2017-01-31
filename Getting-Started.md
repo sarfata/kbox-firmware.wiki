@@ -39,6 +39,48 @@ The data you receive is a combination of:
 
 Note that while you are connected, the LED is green. If your iDevice disconnects, the LED will go back to blue. You can have more than one device connected at the same time ([[up to 8 at the moment|https://github.com/sarfata/kbox-firmware/blob/master/src/esp/NetServer.h#L76]]).
 
+# Connecting via USB
+
+KBox generates log messages to the USB console. Those can be very handy when you are making changes to the source code, or just to understand what KBox is doing.
+
+To access the logs, you can connect with any serial console and configuration 115200,8,N,1 (speed 115200 bytes per second, 8bits, no parity, 1 stop bit).
+
+If you have `platformio` installed (see [[Developer Setup|developer-setup]]), you can use the integrated serial console with the command `platformio device monitor -b 115200`. Use Ctrl-C on your keyboard to stop the logs.
+
+This is what the output looks like:
+
+````
+$ platformio device monitor -b 115200
+--- Miniterm on /dev/ttyACM0  115200,8,N,1 ---
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
+D main.cpp:53 Starting
+D SDCardTask.cpp:31 init sdcard ...
+D NMEA2000Task.cpp:86 Sending message on n2k bus - pgn=127508 prio=6 src=0 dst=255 len=8 result=fail
+D NMEA2000Task.cpp:89 TX: $PCDIN,01F214,00000000,00,0000000000FFFF00*20
+D BarometerTask.cpp:46 Read temperature=98.11 C and pressure=-64681.1 hPa
+D NMEA2000Task.cpp:86 Sending message on n2k bus - pgn=130311 prio=6 src=0 dst=255 len=8 result=fail
+D NMEA2000Task.cpp:89 TX: $PCDIN,01FD07,00000000,00,0041069104295703*51
+D TaskManager.cpp:68 -------------------------------------------------------------------------------------
+D TaskManager.cpp:70 ID         TaskName       Runs Total (ms) Average (us)  Min (us)  Max (us)
+D TaskManager.cpp:74  0              MFD  536903680          0         0      5233      5181
+D TaskManager.cpp:74  1     RunningLight       5181          5         1      5181      5181
+D TaskManager.cpp:74  2              ADC       5181          5         1      5181      5233
+D TaskManager.cpp:74  3              IMU       5233          5         0      5233      5165
+D TaskManager.cpp:74  4        Barometer       5233          5         1      5233      5233
+D TaskManager.cpp:74  5         NMEA2000       5233          5         1      5233      5233
+D TaskManager.cpp:74  6     NMEA Reader1       5233          5         1      5233      5233
+D TaskManager.cpp:74  7     NMEA Reader2       5233          5         1      5233      5233
+D TaskManager.cpp:74  8             WiFi       5233          5         1      5233      5233
+D TaskManager.cpp:74  9           SDCard       5233          5         1      5233      5233
+D TaskManager.cpp:74 10       USBService      23785         23         1      5233      5233
+D TaskManager.cpp:78 --   totals (in ms)      36432       1285         0         0       316
+D TaskManager.cpp:80 -------------------------------------------------------------------------------------
+D NMEA2000Task.cpp:86 Sending message on n2k bus - pgn=127508 prio=6 src=0 dst=255 len=8 result=fail
+D NMEA2000Task.cpp:89 TX: $PCDIN,01F214,00000000,00,0000000000FFFF04*24
+````
+
+Currently you can only receive messages and not send commands to KBox.
+
 # Installing KBox on your boat
 
 ## Power
