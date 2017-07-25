@@ -6,7 +6,7 @@ Thanks to [PlatformIO](http://platformio.org/) it is very easy to develop for KB
 
 The general steps are the same for all platforms:
 
- - Make sure you have python 2.7 installed and that it is in your system path. If you open a terminal (or command line in Windows) and type `python -v`, you should see something like this:
+ - Make sure you have python 2.7 installed and that it is in your system path. If you open a terminal (or command line in Windows) and type `python --version`, you should see something like this:
 
         $ python --version
         Python 2.7.11
@@ -40,7 +40,7 @@ The general steps are the same for all platforms:
  - Make sure PlatformIO is working
 
         $ platformio --version
-        PlatformIO, version 3.1.0
+        PlatformIO, version 3.4.0
 
 ## Installing Atom
 
@@ -69,7 +69,7 @@ To upload KBox firmware, first make sure you are connected via USB and then run:
 
     $ platformio run -e host -t upload
 
-Most of the time, this command will be able to automatically re-program KBox firmware but in some cases, you might be asked to press the "RESET" or "PROGRAM" button. It is the button in the bottom left of the board.
+On Windows and MacOS, you will need to press the `PROGRAM` button, located in the bottom-left corner of KBox. On Linux, your this is usually not needed.
 
 ## Building and flashing the KBox WiFi firmware
 
