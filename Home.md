@@ -10,4 +10,4 @@ Read the [[Developer setup|developer-setup]] page for more information.
 
 ## Connecting KBox to SignalK Server Node
 
-If you have a Raspberry Pi onboard and would like to connect KBox to the awesome [signalk-server project], read the [[Signalk-server instructions|signalk-server]].
+If you have a Raspberry Pi onboard and would like to connect KBox to the awesome [signalk-server project](https://github.com/SignalK/signalk-server-node/), read the [[Signalk-server instructions|signalk-server]].
