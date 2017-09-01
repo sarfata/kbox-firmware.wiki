@@ -1,14 +1,22 @@
 # How to interface the KBox and signalk-server-node?
 
-1. Make sure [`canboat`](https://github.com/canboat/canboat/) is installed on your linux host. You can check it in running `which analyzer`.
+1. Make sure [`canboat`](https://github.com/canboat/canboat/) is installed on your linux host. 
+
+       $ analyzer
+       INFO 2017-09-01T03:22:35.813Z [analyzer] N2K packet analyzer
+       (C) 2009-2015 Keversoft B.V., Harlingen, The Netherlands
+       For more information see https://github.com/canboat/canboat
+
+       This file is part of CANboat.
+
 1. Configure signalk-server-node json configuration file in [`settings/my_little_boat.json`](https://github.com/SignalK/signalk-server-node/blob/master/settings/actisense-serial-settings.json#L14) (see example below)
 1. Start signalk-server-node!
 
-     ./bin/my_little_boat
+       ./bin/my_little_boat
 
 ## Troubleshooting
 
-If you need to troubleshoot your setup, you can get signalk debug data in exporting DEBUG environment variable before to start signalk:
+If you need to troubleshoot your setup, you can get signalk debug data by exporting a DEBUG environment variable before starting signalk:
 
      export DEBUG=signalk-provider-tcp
 
