@@ -30,7 +30,7 @@ Now using iNavX or another navigation app, connect to `192.168.4.1` on port `101
 
 ![iNavX Configuration for KBox](https://s3.amazonaws.com/kbox-docs/kbox-inavx-connection.png)
 
-The data you receive is a combination of:
+By default, the data you receive is a combination of:
  - everything received from the NMEA1 input
  - everything received from the NMEA2000 bus (messages are converted to NMEA0183 `$PCDIN` sentences - iNavX and a few other apps can decode them)
  - battery voltages and barometer information are also sent in the form of `$PCDIN` sentences
@@ -79,7 +79,7 @@ D NMEA2000Task.cpp:86 Sending message on n2k bus - pgn=127508 prio=6 src=0 dst=2
 D NMEA2000Task.cpp:89 TX: $PCDIN,01F214,00000000,00,0000000000FFFF04*24
 ````
 
-Currently you can only receive messages and not send commands to KBox.
+> For a more advanced way to interact with KBox over USB see the `kbox.py` command line utility in the `tools` folder.
 
 # Installing KBox on your boat
 
@@ -154,7 +154,9 @@ KBox can measure the current going in and out of a battery. If you have a curren
 
 # Next Steps
 
-To reconfigure KBox you need to be able to recompile the source. Take a look at the [[Developer Setup|developer-setup]] page and then at the file `src/host/main.cpp` which has most of the configuration.
+Your KBox can be configured by editing a file on the SDCard. See [[Configuring KBox]] for more information.
+
+If you are a developer, you should look at the [[Developer Setup]] to learn how to re-compile KBox firmware.
 
 # Frequently Asked Questions
 
@@ -181,9 +183,3 @@ by:
     // Connect to an existing network
     WiFi.mode(WIFI_STA);
     WiFi.begin("Comanche", "SuperSecretPassword");
-
-## How to change the NMEA0183 speed?
-
-Change the `NMEA1_SERIAL.begin(38400)` line in [[`lib/KBox/src/KBox.cpp`|https://github.com/sarfata/kbox-firmware/blob/master/lib/KBox/src/KBox.cpp#L52]].
-
-     
