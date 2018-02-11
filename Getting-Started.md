@@ -158,28 +158,3 @@ Your KBox can be configured by editing a file on the SDCard. See [[Configuring K
 
 If you are a developer, you should look at the [[Developer Setup]] to learn how to re-compile KBox firmware.
 
-# Frequently Asked Questions
-
-## How to change the WiFi network name and add a password?
-
-Edit [[src/esp/main.cpp|https://github.com/sarfata/kbox-firmware/blob/master/src/esp/main.cpp#L47]] and replace:
-
-    WiFi.softAP("KBox");
-
-by:
-
-    // Create a new network with a password
-    WiFi.softAP("Comanche", "SuperSecretPassword")
-
-## How to connect to an existing WiFi network?
-
-Edit [[src/esp/main.cpp|https://github.com/sarfata/kbox-firmware/blob/master/src/esp/main.cpp#L47]] and replace:
-
-    WiFi.mode(WIFI_AP);
-    WiFi.softAP("KBox");
-
-by:
-
-    // Connect to an existing network
-    WiFi.mode(WIFI_STA);
-    WiFi.begin("Comanche", "SuperSecretPassword");
