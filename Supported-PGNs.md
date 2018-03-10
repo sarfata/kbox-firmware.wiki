@@ -12,7 +12,7 @@ Here is the list of PGNs that are currently sent or received by KBox.
 | 127508 | Battery voltage and current | KBox sends 4 battery voltages: Supply voltage, and Bat1, Bat2, Bat3. No current information is sent at the moment. | :white_check_mark:Canboat analyzer<br/>:white_check_mark:iNavX.<br/> :no_entry_sign:Does not work with Raymarine i70. Will require some further investigation. |
 | 127250 | Vessel Heading | KBox sends current magnetic heading measured by internal compass. | :white_check_mark: Canboat analyzer<br/>:white_check_mark:Raymarine i70 |
 | 127257 | Attitude | KBox sends the current pitch and roll of the boat. Yaw is also sent but is always 0. | :white_check_mark:Canboat analyzer<br/>:white_check_mark:Raymarine i70 only shows roll as "tilt". |
-
+|129026 | COG & SOG | It provides Course Over Ground (COG) and Speed Over Ground (SOG) | | |
 
 
 ## Future plans
@@ -23,7 +23,7 @@ And here is a list of other PGNs and our plans for them.
 |--------|----------------------------------|-------------------------------|--------------------------------------------------------------------------------------------------------------|
 | 126992 | System Time                      | 👍                            | We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS |
 | 129025 | Position, Rapid update (lat/lon) | 👍                            | We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS |
-| 129026 | COG & SOG                        | 👍                            | We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS |
+~~| 129026 | COG & SOG                        | 👍                            | We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS |~~
 | 129029 | GNSS Position data               | 👍                            | We should support receiving this at least. Not sure about sending it.                                        |
 | 129539 | GNSS DOP                         | 🚫                            |                                                                                                              |
 | 129540 | GNSS Satellites in view          | 🚫                            |                                                                                                              |
