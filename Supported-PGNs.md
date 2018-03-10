@@ -23,7 +23,7 @@ And here is a list of other PGNs and our plans for them.
 |--------|----------------------------------|-------------------------------|--------------------------------------------------------------------------------------------------------------|
 | 126992 | System Time                      | 👍                            | We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS |
 | 129025 | Position, Rapid update (lat/lon) | 👍                            | We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS |
-~~| 129026 | COG & SOG                        | 👍                            | We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS |~~
+|~~129026~~|~~COG & SOG~~                        | :heavy_check_mark:                            |~~We should support receiving this to set the time and also sending it when we are connected via NMEA to a GPS ~~|
 | 129029 | GNSS Position data               | 👍                            | We should support receiving this at least. Not sure about sending it.                                        |
 | 129539 | GNSS DOP                         | 🚫                            |                                                                                                              |
 | 129540 | GNSS Satellites in view          | 🚫                            |                                                                                                              |
