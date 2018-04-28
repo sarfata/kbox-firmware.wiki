@@ -9,7 +9,7 @@ We recommend using a CMSIS-DAP compatible SWD/JTAG connector. The [Armstart
 IBDAP-CMSIS-DAP](https://github.com/Armstart-com/IBDAP-CMSIS-DAP) is only $19 and widely available.
 
 Follow the [Armstart instructions](https://github.com/Armstart-com/IBDAP-CMSIS-DAP) to compile OpenOCD with CMSIS-DAP
-support.
+support. EDIT: Apparently Armstart disappeared. Backup of the instructions found [here](https://github.com/devanlai/IBDAP-CMSIS-DAP).
 
 To run OpenOCD, simply type:
 
