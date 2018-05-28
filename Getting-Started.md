@@ -120,7 +120,7 @@ The first one should be connected to an AIS receiver or to a GPS. For example, t
 
 > **About NMEA0183 wiring**
 >
-> If you do not understand why the inputs have a `-` and `+` but the output have a `GND`, `-` and `+` I strongly recommend reading [[Actisense NMEA0183 "bible"|http://www.actisense.com/products/nmea-0183/nbf-3/downloads-nbf-3.html?download=271:nbf-3-nmea-0183-information-sheet]]. It's succinct, clear and exhaustive!
+> If you do not understand why the inputs have a `-` and `+` but the output have a `GND`, `-` and `+` I strongly recommend reading [[Actisense NMEA0183 "bible"|https://www.actisense.com/wp-content/uploads/2017/07/NMEA-0183-Information-sheet-issue-4-1-1.pdf]]. It's succinct, clear and exhaustive!
 
 ## NMEA0183 Outputs
 
