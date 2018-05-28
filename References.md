@@ -2,6 +2,7 @@
 
  - ["NMEA Revealed" (NMEA0183 doc by Eric S Raymond of the GPSD project) - excellent](http://www.catb.org/gpsd/NMEA.html)
  - [The NMEA0183 protocol](http://download.eiva.dk/online-training/Related%20Topics/The%20NMEA%200183%20Protocol.pdf)
+ - [NMEA0183 Information Sheet](https://www.actisense.com/wp-content/uploads/2017/07/NMEA-0183-Information-sheet-issue-4-1-1.pdf) by Actisense
 
 
 # NMEA2000 References
