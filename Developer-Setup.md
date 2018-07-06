@@ -42,6 +42,19 @@ The general steps are the same for all platforms:
         $ platformio --version
         PlatformIO, version 3.4.0
 
+### Running the tests on Windows
+
+To run the tests on Windows, you will need to install the 'gcc' compiler. We recommend downloading it via 'MinGW-64'.
+
+ - Download [MinGW-w64 with GCC v6.3.0](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/6.3.0/threads-posix/dwarf/i686-6.3.0-release-posix-dwarf-rt_v5-rev2.7z/download)
+ - Decompress that file somewhere on your system - for example in `c:\mingw-64`
+ - Add the compiler to your PATH environment variables
+   - Type 'system' in the Windows start menu and Open the 'System' control panel
+   - Click 'Advanced System Settings'
+   - Click 'Environment Variables'
+   - Edit 'Path'
+   - Add `C:\mingw-64\i686-6.3.0-release-posix-dwarf-rt_v5-rev2\mingw32\bin`
+
 ## Installing Atom
 
 > **This step is optional.**
