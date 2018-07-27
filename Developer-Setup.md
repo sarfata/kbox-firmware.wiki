@@ -74,6 +74,12 @@ If you do not already have a favorite IDE, you can use [Atom](https://atom.io). 
 
 ## Building KBox firmware
 
+> **If you are upgrading**
+>
+> If you are doing an upgrade, rather than a new install, 
+> it's always a good idea to run `platformio update` before building
+> a new firmware. This will make sure you have the most recent version of platformio.
+
 To build KBox firmware, make sure you are in the `kbox-firmware` directory and run:
 
     $ platformio run -e host
